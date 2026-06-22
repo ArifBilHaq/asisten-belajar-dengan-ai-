@@ -1,0 +1,7 @@
+# Wajib (kedua backend butuh ini)
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Hanya jika pakai AI_BACKEND=gemini
+# (boleh tidak diinstall kalau pakai ollama saja)
+google-generativeai>=0.8.0
